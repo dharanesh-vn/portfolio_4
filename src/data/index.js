@@ -9,8 +9,8 @@ export const personalDetails = {
 name: "NIKHIL R",
 email: "nikhil13578@gmail.com",
 phone: "+917092633049",
-linkedin: "https://www.linkedin.com/in/nikhil-r-5b3a3b1b1/", // Replace with actual link
-github: "https://github.com/Nikhil211205t",
+linkedin: "http://www.linkedin.com/in/nikhil2112", // Replace with actual link
+github: "https://github.com/Nikhil211205",
 };
 export const educationDetails = {
 degree: "M.Sc Decision and Computing Sciences",
